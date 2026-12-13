@@ -19,18 +19,18 @@
         "contact": "اتصل بالدعم"
     },
     "home": {
-        "discover_services": "اكتشف الخدمات",
-        "discover_products": "اكتشف المنتجات",
+        "discover_services": "حمّل التطبيق",
+        "discover_products": "سجّل شركتك",
         "about_us": "من نحن",
         "Awn_app": "تطبيق مارناس",
-        "number_speak": "ارقام تتحدث",
-        "download_app": "حمل التطبيق الآن",
-        "oman_vission": "رؤية عمان 2026",
-        "support_product": "ندعم المنتج",
-        "Omani": "العماني...",
-        "product_quality": "منتجاتنا تخضع لأعلى معايير الجودة العمانية المعتمدة.",
-        "certified_quality": "جودة معتمدة",
-        "supporting_the_national_economy": "ابدأ رحلتك في دعم الاقتصاد الوطني. تصفح، قارن، واشترِ المنتجات العمانية بكل سهولة وأمان من خلال تطبيقنا المتكامل.",
+        "number_speak": "أرقام تتحدث",
+        "download_app": "حمل التطبيق",
+        "oman_vission": "من المصنع إلى بيتك",
+        "support_product": "منتجات مصانعنا",
+        "Omani": "في مكان واحد",
+        "product_quality": "نراجع كل شركة قبل انضمامها إلى مارناس.",
+        "certified_quality": "شركات موثّقة",
+        "supporting_the_national_economy": "تصفّح منتجات المصانع المحلية واطلبها من جوالك، وادفع بأمان، ويوصلك طلبك إلى باب بيتك.",
         "main_image_description": "نربط الشركات بالمستهلك مباشرة. نسعى لتمكين الابتكار الصناعي المحلي وبناء جسور الثقة بين المنتج الوطني والمستهلك العالمي."
     },
     "footer": {

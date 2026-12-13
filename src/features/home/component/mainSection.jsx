@@ -1,9 +1,10 @@
 import i18next from "i18next";
 import { useNavigate, useLocation } from "react-router-dom";
-import mainImage from "../../../assets/images/mainImage.png";
+import mainImage from "../../../assets/images/01-مصنع.png";
 import settings from "../../../assets/images/settings.svg";
+const MainSection = ({homePageData}) => {
+    const googlePlayLink = homePageData?.data?.google_play_link || "#";
 
-const MainSection = () => {
   const navigate = useNavigate();
   const location = useLocation();
 
@@ -27,13 +28,18 @@ const MainSection = () => {
   const handleDiscoverProducts = () => {
     navigate(getLocalizedPath("Products"));
   };
+  const handleGooglePlayClick = () => {
+    if (googlePlayLink !== "#") {
+      window.open(googlePlayLink, "_blank", "noopener,noreferrer");
+    }
+  };
 
   return (
     <div className="mt-[4rem] lg:mt-[8rem] container mx-auto pb-[3rem] md:pb-[7rem] px-4 md:px-0">
       <div className="grid lg:grid-cols-2 gap-[2rem]">
         {/* first section */}
         <div>
-          <div className="w-[9rem] bg-[#06641A1A] gap-x-2 rounded-4xl h-[2rem] flex justify-center items-center mx-auto lg:mx-0">
+          <div className="w-fit p-4 bg-[#06641A1A] gap-x-2 rounded-4xl h-[2rem] flex justify-center items-center mx-auto lg:mx-0">
             <div className="w-[0.5rem] h-[0.5rem] rounded-full bg-primary"></div>
             <p className="text-[0.9rem] text-primary font-bold">
               {i18next.t("home.oman_vission")}
@@ -43,7 +49,7 @@ const MainSection = () => {
           {/* Desktop heading */}
           <div className="lg:block hidden">
             <h1
-              className={`text-secondary lg:text-[7rem] text-[3rem] font-bold text-center ${i18next.language == "ar" ? "lg:text-right" : "lg:text-left"}`}
+              className={`text-[#009444] lg:text-[5rem] text-[3rem] font-bold text-center ${i18next.language == "ar" ? "lg:text-right" : "lg:text-left"}`}
             >
               {i18next.t("home.support_product")}
               <br />
@@ -67,13 +73,14 @@ const MainSection = () => {
 
           <div className="mt-[2rem] md:mt-[3rem] flex flex-col sm:flex-row gap-y-3 sm:gap-y-0 gap-x-[1rem] justify-center lg:justify-start">
             <button 
-              onClick={handleDiscoverServices}
+            onClick={handleGooglePlayClick}
+              // onClick={handleDiscoverServices}
               className="w-full sm:w-[14rem] h-[3.5rem] md:h-[4rem] bg-primary cursor-pointer shadow-lg text-[1rem] md:text-[1.2rem] font-bold rounded-md text-white hover:bg-primary/90 transition-colors"
             >
               {i18next.t("home.discover_services")}
             </button>
             <button 
-              onClick={handleDiscoverProducts}
+              // onClick={handleDiscoverProducts}
               className="w-full sm:w-[14rem] h-[3.5rem] md:h-[4rem] cursor-pointer bg-[#DDE0E4] shadow-lg text-[1rem] md:text-[1.2rem] font-bold rounded-md text-dark hover:bg-[#ccd0d4] transition-colors"
             >
               {i18next.t("home.discover_products")}
@@ -85,7 +92,7 @@ const MainSection = () => {
         <div className="relative mt-[2rem] lg:mt-0">
           <img
             style={{ boxShadow: "0px 25px 50px -12px #00000040" }}
-            className="w-full lg:h-[40rem] h-[18rem] md:h-[25rem] rounded-[1.5rem] md:rounded-[3rem] object-cover lg:rotate-[3deg] shadow-2xl"
+            className="w-full lg:h-[40rem] h-[18rem] md:h-[25rem] rounded-[1.5rem] md:rounded-[3rem] object-cover shadow-2xl"
             src={mainImage}
             alt="Main section"
           />

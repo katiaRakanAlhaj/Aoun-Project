@@ -29,7 +29,7 @@ const Home = () => {
     <div>
       <MetaHelmet title={"Marnas | Home"} description={"Home"} />
       <ScrollToTop />
-      <MainSection />
+      <MainSection homePageData = {homePageData}/>
       <About />
       <Achievements />
       <div ref={uploadSectionRef}>

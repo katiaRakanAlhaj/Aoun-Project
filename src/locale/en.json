@@ -19,19 +19,19 @@
         "contact": "Contact Support"
     },
     "home": {
-        "discover_services": "Discover Services",
-        "discover_products": "Discover Products",
+        "discover_services": "Download the app",
+        "discover_products": "Register your company",
         "browse_products": "Browse products",
         "about_us": "About Us",
         "Awn_app": "The marnas application",
         "number_speak": "Numbers speak",
-        "download_app": "Download the app now",
-        "oman_vission": "Oman Vision 2026",
-        "support_product": "We support the product",
-        "Omani": "Omani",
-        "product_quality": "Our products meet the highest certified Omani quality standards.",
-        "certified_quality": "Certified Quality",
-        "supporting_the_national_economy": "Start your journey in supporting the national economy. Browse, compare, and buy Omani products easily and securely through our all-in-one application.",
+        "download_app": "Download the app",
+        "oman_vission": "From the factory to your home",
+        "support_product": "Local factory products,",
+        "Omani": "all in one place",
+        "product_quality": "We review every company before it joins Marnas.",
+        "certified_quality": "Verified companies",
+        "supporting_the_national_economy": "Browse local factory products, order from your phone, pay securely, and get your order delivered to your door.",
         "main_image_description": "We connect businesses directly with consumers. We strive to empower local industrial innovation and build bridges of trust between national products and the global consumer."
     },
     "footer": {
