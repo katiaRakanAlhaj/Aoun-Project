@@ -20,9 +20,9 @@ const Navbar = () => {
   const items = [
     { desc: t("menu.home"), path: "" },
     { desc: t("menu.about_the_platform"), path: "Platform" },
-    { desc: t("menu.services"), path: "Services" },
+    // { desc: t("menu.services"), path: "Services" },
     { desc: t("menu.products"), path: "Products" },
-    { desc: t("menu.blog"), path: "Blog" },
+    // { desc: t("menu.blog"), path: "Blog" },
     { desc: t("menu.contact_us"), path: "Contact" },
   ];
 

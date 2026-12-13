@@ -7,7 +7,7 @@ const SingleBlog = () => {
   return (
     <div>
       <ScrollToTop />
-      <MetaHelmet title={"blog"} description={"blog"} />
+      <MetaHelmet />
       <div className="lg:block hidden container6 mx-auto mb-[5rem]">
         <SingleBlogBanner />
         <SingleBlogGrid />

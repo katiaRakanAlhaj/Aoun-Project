@@ -9,7 +9,7 @@ import PlatformWorking from "../features/platform/component/platformWorking";
 const Platform = () => {
   return (
     <div>
-      <MetaHelmet title={"Marnas | Platform"} description={"Platform"} />
+      <MetaHelmet />
       <ScrollToTop />
       <PlatformImage />
       <PlatformWorking />

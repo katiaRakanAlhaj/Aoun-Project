@@ -19,7 +19,7 @@ const Services = () => {
   return (
     <div>
       <ScrollToTop />
-      <MetaHelmet title={"Marnas | Services"} description={"Services"} />
+      <MetaHelmet />
       <ServiceImage />
       <OurStoryService />
       <JourneyOfSuccess />

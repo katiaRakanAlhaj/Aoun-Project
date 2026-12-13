@@ -10,7 +10,7 @@ import SocialIcons from "../../features/contact/component/socialIcons";
 import { useFetchContact } from "../../features/contact/hook/useFetchContact";
 
 const Footer = () => {
-  const {data:contactData , isLoading:contactDataLoading , error:contactDataError} = useFetchContact();
+  const { data: contactData, isLoading: contactDataLoading, error: contactDataError } = useFetchContact();
   const { t } = useTranslation();
   const location = useLocation();
 
@@ -34,12 +34,10 @@ const Footer = () => {
   const isActive = (itemPath) => {
     const pathWithoutLang = location.pathname.replace(/^\/(en|ar)/, "");
 
-    // Handle home page
     if (itemPath === "") {
       return pathWithoutLang === "" || pathWithoutLang === "/";
     }
 
-    // Handle about_the_platform
     if (itemPath === "Platform" || itemPath === "about_the_platform") {
       return (
         pathWithoutLang === "/Platform" ||
@@ -49,7 +47,6 @@ const Footer = () => {
       );
     }
 
-    // Handle other paths
     return (
       pathWithoutLang === `/${itemPath}` ||
       pathWithoutLang === itemPath ||
@@ -60,23 +57,28 @@ const Footer = () => {
 
   const firstColumn = [
     { desc: t("menu.home"), path: "" },
-    {
-      desc: t("menu.about_the_platform"),
-      path: "Platform",
-    },
-    { desc: t("menu.services"), path: "Services" },
+    { desc: t("menu.about_the_platform"), path: "Platform" },
+    // { desc: t("menu.services"), path: "Services" },
   ];
 
   const secondColumn = [
     { desc: t("menu.products"), path: "Products" },
-    { desc: t("menu.blog"), path: "Blog" },
+    // { desc: t("menu.blog"), path: "Blog" },
     { desc: t("menu.contact_us"), path: "Contact" },
+  ];
+
+  // New Legal Links Array
+  const legalLinks = [
+    { desc: t("footer.terms_and_conditions"), path: "Terms" },
+    { desc: t("footer.privacy_policy"), path: "Privacy" },
+    { desc: t("footer.return_refund_policy"), path: "Returns" },
+    { desc: t("footer.shipping_policy"), path: "Shipping" },
   ];
 
   return (
     <div
       style={{ boxShadow: "0px 8px 44px 0px #00000040" }}
-      className="w-full h-auto lg:h-[27rem] bg-white py-[2rem] md:py-[4rem]"
+      className="w-full h-auto lg:h-auto bg-white py-[2rem] md:py-[4rem]"
     >
       <div className="container1 mx-auto px-4 md:px-0">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-0">
@@ -86,16 +88,18 @@ const Footer = () => {
           >
             <Link to={getLocalizedPath("")}>
               <img
-                className={`w-[20rem] ${i18next.language == "ar"?'md:mr-[-6.2rem]':'md:ml-[-6.2rem]'} cursor-pointer mt-[-10rem]`}
+                className={`w-[20rem] ${i18next.language == "ar" ? 'md:mr-[-6.2rem]' : 'md:ml-[-6.2rem]'} cursor-pointer mt-[-10rem]`}
                 src={logo}
                 alt="logo"
               />
             </Link>
             <p className="text-[#78716C] text-md w-full md:w-[55%] leading-relaxed lg:mt-[-10rem] mt-[-8rem] mx-auto md:mx-0">
-              {i18next.t("footer.footer_description")}{" "}
+              {i18next.t("footer.footer_description")}
+              <br />
+              {i18next.t("footer.copy")}
             </p>
             <div className="flex gap-x-4 mt-[1.5rem] justify-center md:justify-start">
-             <SocialIcons contactData = {contactData}/>
+              <SocialIcons contactData={contactData} />
             </div>
           </div>
 
@@ -144,13 +148,32 @@ const Footer = () => {
 
         <div className="w-full h-[1px] bg-[#E7E5E4] mt-[2rem]"></div>
 
-        <div className="flex justify-center items-center mt-[2rem]">
+        {/* Bottom Section - Copyright & Legal Links */}
+        <div className="flex flex-col items-center justify-center mt-[2rem] gap-y-4">
           <p className="text-[#ADADAD] text-sm md:text-lg text-center">
             {i18next.t("footer.footer_rights")}
           </p>
+
+          {/* Legal Links Row */}
+          <div className="flex flex-wrap justify-center items-center gap-x-4 gap-y-2 md:gap-x-6">
+            {legalLinks.map((link, index) => (
+              <div key={index} className="flex items-center gap-x-4 md:gap-x-6">
+                <Link to={getLocalizedPath(link.path)}>
+                  <p className="text-[#009444] text-sm md:text-[1.1rem] font-medium hover:text-primary/80 transition-colors cursor-pointer">
+                    {link.desc}
+                  </p>
+                </Link>
+                {/* Render divider line except for the last item */}
+                {index !== legalLinks.length - 1 && (
+                  <span className="text-gray-300 text-xl font-light">|</span>
+                )}
+              </div>
+            ))}
+          </div>
         </div>
       </div>
     </div>
   );
 };
+
 export default Footer;

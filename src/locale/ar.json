@@ -1,180 +1,191 @@
 {
-    "menu": {
-        "home": "الرئيسية",
-        "about_the_platform": "عن المنصة",
-        "services": "الخدمات",
-        "blog": "المدونة",
-        "products": "المنتجات",
-        "contact_us": "تواصل معنا"
-    },
-    "achievements": "الإنجازات",
-    "available_on": "متوفر على",
-    "Success_partners": "شركاء النجاح",
-    "404": {
-        "title": "عذراً! الصفحة غير موجودة",
-        "message": "ربما تمت إزالة الصفحة التي تبحث عنها أو تغيير اسمها أو أنها غير متاحة مؤقتاً.",
-        "goBack": "العودة",
-        "goHome": "الرئيسية",
-        "help": "تحتاج مساعدة؟",
-        "contact": "اتصل بالدعم"
-    },
-    "home": {
-        "discover_services": "حمّل التطبيق",
-        "discover_products": "سجّل شركتك",
-        "about_us": "من نحن",
-        "Awn_app": "تطبيق مارناس",
-        "number_speak": "أرقام تتحدث",
-        "download_app": "حمل التطبيق",
-        "oman_vission": "من المصنع إلى بيتك",
-        "support_product": "منتجات مصانعنا",
-        "Omani": "في مكان واحد",
-        "product_quality": "نراجع كل شركة قبل انضمامها إلى مارناس.",
-        "certified_quality": "شركات موثّقة",
-        "supporting_the_national_economy": "تصفّح منتجات المصانع المحلية واطلبها من جوالك، وادفع بأمان، ويوصلك طلبك إلى باب بيتك.",
-        "main_image_description": "نربط الشركات بالمستهلك مباشرة. نسعى لتمكين الابتكار الصناعي المحلي وبناء جسور الثقة بين المنتج الوطني والمستهلك العالمي."
-    },
-    "footer": {
-        "footer_description": "المنصة الرسمية الرائدة لربط الشركات العمانية بالمستهلكين، تماشياً مع أهداف السلطنة في تعزيز القيمة المحلية المضافة.",
-        "footer_rights": "© 2024 منصة مارناس. جميع الحقوق محفوظة."
-    },
-    "platform_working": {
-        "about_platform": "عن المنصة",
-        "user_journey": "رحلة المستخدم",
-        "platform_working": "كيف تعمل المنصة؟",
-        "step": "الخطوة",
-        "business_registration": "تسجيل المنشأة",
-        "register_factory": "سجل مصنعك أو شركتك في دقائق عبر واجهة سهلة وسريعة.",
-        "add_products": "إضافة المنتجات",
-        "upload_product_list": "ارفع قائمة منتجاتك مع تفاصيل المواصفات والصور الاحترافية.",
-        "Listing_and_linking": "الإدراج والربط",
-        "product_displayed": "يتم عرض منتجاتك في السوق الرقمي للمشترين والباحثين عن الجودة.",
-        "acquisition_and_selling": "الاستحواذ والبيع",
-        "receive_orders": "استقبل الطلبات مباشرة ونمو مبيعاتك عبر قنواتنا التسويقية."
-    },
-    "for_company": {
-        "for_company": "للشركات والمصانع",
-        "Expand your company's horizons": "وسّع آفاق شركتك",
-        "Digitally": "رقمياً",
-        "companies_offers": "نقدم للشركات العمانية منصة متكاملة للنمو. من خلالنا، يمكنك الوصول إلى قاعدة عملاء واسعة محلياً وإقليمياً، مع أدوات تحليلية متقدمة وفريق تسويق متخصص يبرز جودة منتجاتك",
-        "Integrated digital identity for your company": "هوية رقمية متكاملة لشركتك",
-        "Smart inventory management tools": "أدوات إدارة المخزون الذكية",
-        "Sales performance and growth reports": "تقارير أداء المبيعات والنمو",
-        "professional_marketing": "تسويق احترافي لعلامتك التجارية",
-        "Increase in digital reach": "زيادة في الانتشار الرقمي",
-        "register_company": "سجل شركتك الآن"
-    },
-    "For_buyers_and_consumers": {
-        "For_buyers_and_consumers": "للمشترين والمستهلكين",
-        "support_company": "ادعم اقتصاد وطنك بلمسة زر واحدة",
-        "discover_best_products": "اكتشف أفضل المنتجات العمانية التي تضاهي الجودة العالمية. منصتنا توفر لك تجربة تسوق حديثة، آمنة، وداعمة للمنتج المحلي الذي تفتخر به",
-        "Ease_of_discovery": "سهولة الاكتشاف",
-        "true_and_security": "ثقة وأمان",
-        "smart_search": "بحث ذكي حسب الفئات",
-        "secure_payment": "دفع آمن وضمان محلي",
-        "download_app": "حمل التطبيق"
-    },
-    "build_future": {
-        "build_future": "لنصنع المستقبل معاً",
-        "be_part_of_industrial_transformation": "كونوا جزءاً من التحول الصناعي الرقمي في سلطنة عمان. انضموا إلى آلاف الشركات والمشترين اليوم."
-    },
-    "services_description": {
-        "services": "خدماتنا",
-        "our_story_and_vision": "قصتنا ورؤيتنا",
-        "Omani_innovation": "نحن نؤمن بأن الابتكار والجودة العمانية يستحقان الوصول إلى كل بيت.منصة الصناعة العمانية هي المبادرة الرقمية الرائدة التي تسعى لتحويل القطاع الصناعي في السلطنة بما يتواكب مع رؤية عمان 2026",
-        "digital_enviroment": "نهدف إلى خلق بيئة رقمية متكاملة تدعم الصناعات المحلية وتعزز من تنافسيتها عالمياً من خلال التكنولوجيا والذكاء الاصطناعي."
-    },
-    "journey_of_success": {
-        "journey_of_success": "رحلة النجاح",
-        "Business_registration": "تسجيل المنشأة",
-        "simple_steps": "خطوات بسيطة لتوثيق مصنعك واعتماده رسمياً في المنصة.",
-        "add_products": "إضافة المنتجات",
-        "upload_product_list": "ارفع تفاصيل منتجاتك، صورها، ومواصفاتها الفنية بكل سهولة.",
-        "display_product": "عرض المنتجات",
-        "product_appear": "تظهر منتجاتك في واجهة عصرية تصل لآلاف المستهلكين يومياً.",
-        "Acquisition_and_Selling": "الاستحواذ والبيع",
-        "receive_orders": "استقبل الطلبات وتمم عمليات البيع بشكل آمن ومباشر."
-    },
-    "Technical_solutions": {
-        "technical_solutions": "الحلول التقنية",
-        "order_and_purchase_system": "نظام الطلب والشراء",
-        "electronic_payment": "الدفع الإلكتروني",
-        "factory_profiles": "ملفات تعريف المصانع",
-        "digital_marketing": "التسويق الرقمي",
-        "reports_and_analytics": "التقارير والتحليلات"
-    },
-    "ForIndustrialCompanies": {
-        "for_industrial_companies": "للشركات الصناعية",
-        "double_your_growth": "ضاعف نموك الرقمي وارفع سقف مبيعاتك عبر الانضمام لأكبر تجمع صناعي عماني. منصتنا توفر لك الأدوات اللازمة للوصول لأسواق جديدة.",
-        "register_your_factory_now": "سجل مصنعك الآن"
-    },
-    "PartnerInConstruction": {
-        "be_a_partner": "كن شريكاً في البناء",
-        "shopping_support_message": "تسوقك للمنتجات العمانية ليس مجرد شراء، بل هو دعم مباشر للموظف العماني واستثمار في قوة اقتصادنا الوطني."
-    },
-    "AppDownloadFooter": {
-        "platform_in_your_pocket": "المنصة في جيبك",
-        "download_app_description": "حمل التطبيق الآن واستمتع بتجربة تسوق صناعية فريدة."
-    },
-    "ProductImage": {
-        "products_showroom": "معرض المنتجات وشركاء النجاح",
-        "products_description": "المنصة الصناعية العمانية المتكاملة لاستعراض الابتكارات المحلية وربط المصنعين العمانيين بالأسواق العالمية بدعم من نخبة المؤسسات السيادية والشركاء الاستراتيجيين."
-    },
-    "ProductsGrid": {
-        "browse_industrial_products": "تصفح المنتجات الصناعية",
-        "explore_description": "استكشف التميز الصناعي العماني عبر مختلف القطاعات",
-        "see_more": "شاهد المزيد"
-    },
-    "GovernmentAgencies": {
-        "join_our_industrial_community": "انضم إلى مجتمعنا الصناعي",
-        "stay_updated": "ابقَ على اطلاع بأحدث المنتجات والفرص الاستثمارية في القطاع الصناعي العماني."
-    },
-    "FAQ": {
-        "faq_title": "الأسئلة المتكررة",
-        "faq_subtitle": "حلول سريعة لاستفساراتكم"
-    },
-    "ContactGrid": {
-        "contact_us_directly": "تواصلوا معنا مباشرة",
-        "response_time": "سنقوم بالرد على استفساراتكم خلال أقل من 24 ساعة عمل.",
-        "full_name": "الاسم الكامل",
-        "email": "البريد الإلكتروني",
-        "subject": "الموضوع",
-        "message": "الرسالة",
-        "send": "إرسال",
-        "email_title": "البريد الإلكتروني",
-        "phone_title": "الهاتف",
-        "main_headquarters": "المقر الرئيسي",
-        "address": "سلطنة عمان، مسقط، منطقة غلا الصناعية، الطابق الرابع"
-    },
-    "blog": {
-        "blog": "المدونة",
-        "search_for_news": "ابحث عن خبر",
-        "search": "بحث",
-        "filter_and_sort": "تصفية وترتيب",
-        "all": "الكل",
-        "read_more": "قراءة المزيد",
-        "apply_filter": "تطبيق الفلتر",
-        "reset": "إعادة تعيين",
-        "see_more": "شاهد المزيد",
-        "loading": "جاري التحميل...",
-        "filter_by": "تصفية حسب",
-        "last_news": "آخر الأخبار",
-        "blog_description": "يُقدّم هذا القسم أحدث الأخبار الاقتصادية في سلطنة عُمان، بما في ذلك اتفاقيات الوقود المستدام، أسعار النفط، وأذون الخزانة. كما يسلّط الضوء على فعاليات دعم ريادة الأعمال والمعارض التي تعزز بيئة الاستثمار والتنمية الصناعية.",
-        "no_results": "لا توجد أخبار",
-        "loading_news": "جاري تحميل الأخبار"
-    },
-    "contact_banner": {
-        "contact_us": "تواصل معنا",
-        "contact_description": "نحن هنا لتمكين رحلتكم الصناعية في سلطنة عمان. فريق الخبراء لدينا متاح دائماً للإجابة على استفساراتكم التقنية واللوجستية وضمان استمرارية إنتاجكم."
-    },
-    "contact_validation": {
-        "name_req": "الاسم الكامل مطلوب",
-        "email_req": "البريد الإلكتروني مطلوب",
-        "email_invalid": "البريد الإلكتروني غير صالح",
-        "subject_required": "الموضوع مطلوب",
-        "message_required": "الرسالة مطلوبة",
-        "sending": "ارسال...",
-        "message send successfully": "تم ارسال البيانات بنجاح",
-        "Error sending messag": "حدث خطأ بارسال البيانات"
-    }
-
+  "site_title": "منصة مارناس",
+  "site_description": "مارناس منصة إلكترونية ذكية تربط المصانع والشركات المحلية بالمستهلك مباشرة.",
+  "cookies": {
+    "message": "يستخدم هذا الموقع ملفات تعريف الارتباط لضمان أفضل تجربة لك.",
+    "accept": "موافق",
+    "reject": "رفض"
+  },
+  "menu": {
+    "home": "الرئيسية",
+    "about_the_platform": "عن المنصة",
+    "services": "الخدمات",
+    "blog": "المدونة",
+    "products": "المنتجات",
+    "contact_us": "تواصل معنا"
+  },
+  "achievements": "الإنجازات",
+  "available_on": "متوفر على",
+  "Success_partners": "شركاء النجاح",
+  "404": {
+    "title": "عذراً! الصفحة غير موجودة",
+    "message": "ربما تمت إزالة الصفحة التي تبحث عنها أو تغيير اسمها أو أنها غير متاحة مؤقتاً.",
+    "goBack": "العودة",
+    "goHome": "الرئيسية",
+    "help": "تحتاج مساعدة؟",
+    "contact": "اتصل بالدعم"
+  },
+  "home": {
+    "discover_services": "حمّل التطبيق",
+    "discover_products": "سجّل شركتك",
+    "about_us": "من نحن",
+    "Awn_app": "تطبيق مارناس",
+    "number_speak": "أرقام تتحدث",
+    "download_app": "حمل التطبيق",
+    "oman_vission": "من المصنع إلى بيتك",
+    "support_product": "منتجات مصانعنا",
+    "Omani": "في مكان واحد",
+    "product_quality": "نراجع كل شركة قبل انضمامها إلى مارناس.",
+    "certified_quality": "شركات موثّقة",
+    "supporting_the_national_economy": "تصفّح منتجات المصانع المحلية واطلبها من جوالك، وادفع بأمان، ويوصلك طلبك إلى باب بيتك.",
+    "main_image_description": "نربط الشركات بالمستهلك مباشرة. نسعى لتمكين الابتكار الصناعي المحلي وبناء جسور الثقة بين المنتج الوطني والمستهلك العالمي."
+  },
+  "footer": {
+    "footer_description": "مارناس منصة إلكترونية ذكية تربط المصانع والشركات المحلية بالمستهلك مباشرة.",
+    "copy": "مارناس علامة تجارية تابعة للشركة الهندسية للحلول الرقمية المتكاملة ش.ش.و",
+    "footer_rights": "© 2026 مارناس. جميع الحقوق محفوظة.",
+    "terms_and_conditions": "الشروط والأحكام",
+    "privacy_policy": "سياسة الخصوصية",
+    "return_refund_policy": "سياسة الإرجاع والاسترداد",
+    "shipping_policy": "سياسة التوصيل"
+  },
+  "platform_working": {
+    "about_platform": "عن المنصة",
+    "user_journey": "خطوات الانضمام",
+    "platform_working": "كيف تنضم شركتك إلى مارناس؟",
+    "step": "الخطوة",
+    "business_registration": "سجّل شركتك",
+    "register_factory": "عبّئ نموذج التسجيل وأرفق مستندات شركتك.",
+    "add_products": "أضف منتجاتك",
+    "upload_product_list": "ارفع صور منتجاتك وأسعارها ووصفها.",
+    "Listing_and_linking": "المراجعة والنشر",
+    "product_displayed": "يراجع فريق مارناس منتجاتك، وبعدها تظهر في التطبيق.",
+    "acquisition_and_selling": "استقبل الطلبات",
+    "receive_orders": "توصلك طلبات العملاء من التطبيق، وتجهّزها."
+  },
+  "for_company": {
+    "for_company": "للمصانع والشركات",
+    "Expand your company's horizons": "وصّل منتجك",
+    "Digitally": "للمستهلك مباشرة",
+    "companies_offers": "مارناس منصة إلكترونية ذكية تجمع منتجات المصانع والشركات المحلية في مكان واحد، وتوصلها للمستهلك مباشرة.",
+    "Integrated digital identity for your company": "مكان واحد يجمع منتجات المصانع والشركات المحلية",
+    "Smart inventory management tools": "طريق مباشر من المصنع إلى المستهلك",
+    "Sales performance and growth reports": "انضمام سهل، وفريق مارناس يساعدك في البداية",
+    "professional_marketing": "ظهور لعلامتك أمام عملاء جدد",
+    "Increase in digital reach": "منتجات مصانع وشركات محلية",
+    "register_company": "سجّل شركتك الآن"
+  },
+  "For_buyers_and_consumers": {
+    "For_buyers_and_consumers": "للمشترين والمستهلكين",
+    "support_company": "منتجات بلدك، بلمسة زر",
+    "discover_best_products": "اكتشف أفضل المنتجات العمانية التي تضاهي الجودة العالمية. منصتنا توفر لك تجربة تسوق حديثة، آمنة، وداعمة للمنتج المحلي الذي تفتخر به",
+    "Ease_of_discovery": "سهولة الاكتشاف",
+    "true_and_security": "ثقة وأمان",
+    "smart_search": "بحث ذكي حسب الفئات",
+    "secure_payment": "دفع آمن وضمان محلي",
+    "download_app": "حمل التطبيق"
+  },
+  "build_future": {
+    "build_future": "لنكبر معاً",
+    "be_part_of_industrial_transformation": "سجّل شركتك اليوم، وخلّ منتجاتك أقرب لكل بيت في عُمان."
+  },
+  "services_description": {
+    "services": "خدماتنا",
+    "our_story_and_vision": "قصتنا ورؤيتنا",
+    "Omani_innovation": "نحن نؤمن بأن الابتكار والجودة العمانية يستحقان الوصول إلى كل بيت.منصة الصناعة العمانية هي المبادرة الرقمية الرائدة التي تسعى لتحويل القطاع الصناعي في السلطنة بما يتواكب مع رؤية عمان 2026",
+    "digital_enviroment": "نهدف إلى خلق بيئة رقمية متكاملة تدعم الصناعات المحلية وتعزز من تنافسيتها عالمياً من خلال التكنولوجيا والذكاء الاصطناعي."
+  },
+  "journey_of_success": {
+    "journey_of_success": "رحلة النجاح",
+    "Business_registration": "تسجيل المنشأة",
+    "simple_steps": "خطوات بسيطة لتوثيق مصنعك واعتماده رسمياً في المنصة.",
+    "add_products": "إضافة المنتجات",
+    "upload_product_list": "ارفع تفاصيل منتجاتك، صورها، ومواصفاتها الفنية بكل سهولة.",
+    "display_product": "عرض المنتجات",
+    "product_appear": "تظهر منتجاتك في واجهة عصرية تصل لآلاف المستهلكين يومياً.",
+    "Acquisition_and_Selling": "الاستحواذ والبيع",
+    "receive_orders": "استقبل الطلبات وتمم عمليات البيع بشكل آمن ومباشر."
+  },
+  "Technical_solutions": {
+    "technical_solutions": "الحلول التقنية",
+    "order_and_purchase_system": "نظام الطلب والشراء",
+    "electronic_payment": "الدفع الإلكتروني",
+    "factory_profiles": "ملفات تعريف المصانع",
+    "digital_marketing": "التسويق الرقمي",
+    "reports_and_analytics": "التقارير والتحليلات"
+  },
+  "ForIndustrialCompanies": {
+    "for_industrial_companies": "للشركات الصناعية",
+    "double_your_growth": "ضاعف نموك الرقمي وارفع سقف مبيعاتك عبر الانضمام لأكبر تجمع صناعي عماني. منصتنا توفر لك الأدوات اللازمة للوصول لأسواق جديدة.",
+    "register_your_factory_now": "سجل مصنعك الآن"
+  },
+  "PartnerInConstruction": {
+    "be_a_partner": "كن شريكاً في البناء",
+    "shopping_support_message": "تسوقك للمنتجات العمانية ليس مجرد شراء، بل هو دعم مباشر للموظف العماني واستثمار في قوة اقتصادنا الوطني."
+  },
+  "AppDownloadFooter": {
+    "platform_in_your_pocket": "المنصة في جيبك",
+    "download_app_description": "حمل التطبيق الآن واستمتع بتجربة تسوق صناعية فريدة."
+  },
+  "ProductImage": {
+    "products_showroom": "أقسام مارناس",
+    "products_description": "اكتشف منتجات المصانع والشركات المحلية حسب القسم، واطلبها من التطبيق."
+  },
+  "ProductsGrid": {
+    "browse_industrial_products": "أحدث المنتجات",
+    "explore_description": "منتجات من مصانع وشركات محلية، اطلبها من تطبيق مارناس.",
+    "see_more": "شاهد المزيد"
+  },
+  "GovernmentAgencies": {
+    "join_our_industrial_community": "حمّل تطبيق مارناس",
+    "stay_updated": "تصفّح منتجات المصانع المحلية واطلبها من جوالك."
+  },
+  "FAQ": {
+    "faq_title": "الأسئلة المتكررة",
+    "faq_subtitle": "حلول سريعة لاستفساراتكم"
+  },
+  "ContactGrid": {
+    "contact_us_directly": "تواصلوا معنا مباشرة",
+    "response_time": "سنقوم بالرد على استفساراتكم خلال أقل من 24 ساعة عمل.",
+    "full_name": "الاسم الكامل",
+    "email": "البريد الإلكتروني",
+    "subject": "الموضوع",
+    "message": "الرسالة",
+    "send": "إرسال",
+    "email_title": "البريد الإلكتروني",
+    "phone_title": "الهاتف",
+    "main_headquarters": "المقر الرئيسي",
+    "address": "سلطنة عمان، مسقط، منطقة غلا الصناعية، الطابق الرابع"
+  },
+  "blog": {
+    "blog": "المدونة",
+    "search_for_news": "ابحث عن خبر",
+    "search": "بحث",
+    "filter_and_sort": "تصفية وترتيب",
+    "all": "الكل",
+    "read_more": "قراءة المزيد",
+    "apply_filter": "تطبيق الفلتر",
+    "reset": "إعادة تعيين",
+    "see_more": "شاهد المزيد",
+    "loading": "جاري التحميل...",
+    "filter_by": "تصفية حسب",
+    "last_news": "آخر الأخبار",
+    "blog_description": "يُقدّم هذا القسم أحدث الأخبار الاقتصادية في سلطنة عُمان، بما في ذلك اتفاقيات الوقود المستدام، أسعار النفط، وأذون الخزانة. كما يسلّط الضوء على فعاليات دعم ريادة الأعمال والمعارض التي تعزز بيئة الاستثمار والتنمية الصناعية.",
+    "no_results": "لا توجد أخبار",
+    "loading_news": "جاري تحميل الأخبار"
+  },
+  "contact_banner": {
+    "contact_us": "تواصل معنا",
+    "contact_description": "عندك سؤال كعميل أو كشركة؟ راسلنا ونرد عليك خلال يوم عمل."
+  },
+  "contact_validation": {
+    "name_req": "الاسم الكامل مطلوب",
+    "email_req": "البريد الإلكتروني مطلوب",
+    "email_invalid": "البريد الإلكتروني غير صالح",
+    "subject_required": "الموضوع مطلوب",
+    "message_required": "الرسالة مطلوبة",
+    "sending": "ارسال...",
+    "message send successfully": "تم ارسال البيانات بنجاح",
+    "Error sending messag": "حدث خطأ بارسال البيانات"
+  }
 }

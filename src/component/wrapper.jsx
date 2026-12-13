@@ -2,6 +2,7 @@ import { Outlet } from "react-router-dom";
 import Navbar from "./Navbar/Navbar";
 import NavbarMobile from "./Navbar/NavbarMobile";
 import Footer from "./footer/footer";
+import CookieBanner from "./cookies/cookieBanner";
 
 function Wrapper() {
   return (
@@ -15,6 +16,7 @@ function Wrapper() {
       </div>
       <Outlet />
       <Footer/>
+      <CookieBanner />
     </div>
   );
 }

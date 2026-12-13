@@ -18,15 +18,15 @@ const BannerPlatform = ({ image, title }) => {
         {/* Gradient Overlay */}
         <div
           className="absolute inset-0"
-          style={{
-            background:
-              "linear-gradient(0deg, rgba(255, 255, 255, 0.002), rgba(255, 255, 255, 0.002)), linear-gradient(0deg, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0) 100%)",
-          }}
+          // style={{
+          //   background:
+          //     "linear-gradient(0deg, rgba(255, 255, 255, 0.002), rgba(255, 255, 255, 0.002)), linear-gradient(0deg, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0) 100%)",
+          // }}
         />
         {/* Title */}
       </div>
       <div
-        className={`absolute ${i18n.language == "ar" ? "lg:right-[4.5rem] right-[2rem]" : "lg:left-[4.5rem] left-[2rem]"} bottom-[4rem] font-[700] text-white lg:text-[2.3rem] text-[1.8rem]`}
+        className={`absolute ${i18n.language == "ar" ? "lg:right-[4.5rem] right-[2rem]" : "lg:left-[4.5rem] left-[2rem]"} bottom-[4rem] font-[700] text-[#009444] lg:text-[2.3rem] text-[1.8rem]`}
       >
         {title}
       </div>

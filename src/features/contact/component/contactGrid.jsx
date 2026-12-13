@@ -193,7 +193,7 @@ const ContactGrid = ({ contactData, homePageData }) => {
                 </div>
               </div>
 
-              <div className="w-full h-auto py-[2.5rem] bg-secondary rounded-md flex justify-center items-center">
+              <div className="w-full h-auto py-[2.5rem] bg-primary rounded-md flex justify-center items-center">
                 <div className="flex gap-x-[1rem] lg:px-0 px-[1rem]">
                   <img
                     className="w-[2rem] h-[2rem] mt-4"

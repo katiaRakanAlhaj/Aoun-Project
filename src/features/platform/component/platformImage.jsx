@@ -1,5 +1,5 @@
 import i18next from "i18next";
-import imagePlatform from "../../../assets/images/bannerPlatform.png";
+import imagePlatform from "../../../assets/images/04-هيدر-عن-المنصة.png";
 import BannerPlatform from "../../../component/banner/bannerPlatform";
 
 const PlatformImage = ()=> {

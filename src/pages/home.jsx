@@ -27,7 +27,7 @@ const Home = () => {
 
   return (
     <div>
-      <MetaHelmet title={"Marnas | Home"} description={"Home"} />
+      <MetaHelmet />
       <ScrollToTop />
       <MainSection homePageData = {homePageData}/>
       <About />

@@ -1,11 +1,34 @@
 <!doctype html>
-<html lang="en">
+<html lang="ar">
 
 <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>vite-project</title>
+    <title>منصة مارناس</title>
+    <meta name="description" content="مارناس منصة إلكترونية ذكية تربط المصانع والشركات المحلية بالمستهلك مباشرة." />
+
+    <!-- Link preview (WhatsApp, Facebook, X...). These apps do not run JavaScript, so the tags must stay here. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="منصة مارناس" />
+    <meta property="og:title" content="منصة مارناس" />
+    <meta property="og:description" content="مارناس منصة إلكترونية ذكية تربط المصانع والشركات المحلية بالمستهلك مباشرة." />
+    <meta property="og:image" content="https://marnas.om/og-image.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="600" />
+    <meta property="og:image:height" content="600" />
+    <meta property="og:image:alt" content="شعار مارناس" />
+    <meta property="og:locale" content="ar_OM" />
+    <meta name="twitter:card" content="summary" />
+
+    <script>
+        // Show the English title right away on the English site (same language rule as src/i18n.jsx)
+        (function () {
+            var match = location.pathname.match(/^\/(en|ar)(\/|$)/);
+            var lang = match ? match[1] : localStorage.getItem("language");
+            if (lang === "en") document.title = "Marnas Platform";
+        })();
+    </script>
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
 </head>

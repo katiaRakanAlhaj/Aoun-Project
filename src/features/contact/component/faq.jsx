@@ -2,6 +2,7 @@ import { useState } from "react";
 import MainBanner from "../../../component/banner/mainBanner";
 import SecondTitleStyle from "../../../ui/secondTitleStyle";
 import i18next from "i18next";
+import { fixApiTitle } from "../../../locale/apiTitles";
 import { useFetchFaq } from "../hook/useFetchFaq";
 
 const Faq = () => {
@@ -37,7 +38,7 @@ const Faq = () => {
               {/* Category Title */}
               {category.title && (
                 <h2 className="text-[#0B6C4B] text-[1.5rem] font-bold mb-6">
-                  {category.title}
+                  {fixApiTitle(category.title)}
                 </h2>
               )}
 

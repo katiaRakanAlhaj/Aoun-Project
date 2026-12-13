@@ -1,5 +1,6 @@
 import SecondTitleStyle from "../../../ui/secondTitleStyle";
 import i18next from "i18next";
+import { fixApiTitle } from "../../../locale/apiTitles";
 
 const JoinOurIndustrialCommunity = ({ partnerData }) => {
   return (
@@ -18,7 +19,7 @@ const JoinOurIndustrialCommunity = ({ partnerData }) => {
                   {String(sectionIndex + 1).padStart(2, "0")}
                 </p>
                 <p className="text-[1.5rem] font-bold text-dark text-nowrap">
-                  {partnerData.title}
+                  {fixApiTitle(partnerData.title)}
                 </p>
                 <div className="w-full h-[0.01rem] bg-[#D6D3D1] mt-1"></div>
               </div>

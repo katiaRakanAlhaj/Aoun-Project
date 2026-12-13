@@ -23,9 +23,9 @@ const NavbarMobile = () => {
   const items = [
     { desc: t("menu.home"), path: "" },
     { desc: t("menu.about_the_platform"), path: "Platform" },
-    { desc: t("menu.services"), path: "services" },
+    // { desc: t("menu.services"), path: "services" },
     { desc: t("menu.products"), path: "products" },
-    { desc: t("menu.blog"), path: "blog" },
+    // { desc: t("menu.blog"), path: "blog" },
     { desc: t("menu.contact_us"), path: "contact" },
   ];
 

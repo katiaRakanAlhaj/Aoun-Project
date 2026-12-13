@@ -31,7 +31,7 @@ const Products = () => {
   return (
     <div>
       <ScrollToTop />
-      <MetaHelmet title={"Marnas | Products"} description={"Products"} />
+      <MetaHelmet />
       <ProductImage />
       <ProductsGrid productsData={productsData} />
       <JoinOurIndustrialCommunity partnerData={partnerData} />

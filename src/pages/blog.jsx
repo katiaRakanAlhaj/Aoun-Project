@@ -7,7 +7,7 @@ const Blog = () => {
   return (
     <div>
       <ScrollToTop />
-      <MetaHelmet title={"Marnas | blog"} description={"blog"} />
+      <MetaHelmet />
       <BlogDescription />
       <BlogGrid />
     </div>

@@ -17,7 +17,7 @@ const Contact = () => {
   return (
     <>
       <ScrollToTop />
-      <MetaHelmet title = {"Marnas | Contact"} description={"Contact"}/>
+      <MetaHelmet />
       <div>
         <ContactBanner />
         <Faq />
