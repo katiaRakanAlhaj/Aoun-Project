@@ -21,7 +21,7 @@ const Faq = () => {
   return (
     <div className="w-full h-auto bg-white lg:py-[6rem] py-[3rem]">
       <div className="w-full container1 mx-auto">
-        <h1 className="text-[#0B6C4B] font-bold text-[1.7rem]">
+        <h1 className="text-primary font-bold text-[1.7rem]">
           {i18next.t("FAQ.faq_title")}
         </h1>
         <div className="flex gap-x-[2rem] items-center">
@@ -37,7 +37,7 @@ const Faq = () => {
             <div key={categoryIndex}>
               {/* Category Title */}
               {category.title && (
-                <h2 className="text-[#0B6C4B] text-[1.5rem] font-bold mb-6">
+                <h2 className="text-primary text-[1.5rem] font-bold mb-6">
                   {fixApiTitle(category.title)}
                 </h2>
               )}

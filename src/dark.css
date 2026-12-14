@@ -1,0 +1,156 @@
+/*
+  Dark mode. Everything here applies only when <html data-theme="dark">,
+  so the light design is never affected.
+  If you use a NEW colour in a component (e.g. bg-[#ABCDEF]), add it to the matching list below.
+*/
+:root[data-theme="dark"] {
+    color-scheme: dark;
+
+    --text-primary: #3DBE74;
+    /* Green backgrounds stay #009444: white text is hard to read on #3DBE74 */
+    --text-secondary: #6CB6F0;
+    --text-dark: #E8EFEA;
+
+    --dark-page: #0F1512;
+    --dark-surface: #18201C;
+    --dark-raised: #222C27;
+    --dark-chip: #1F3A2B;
+    --dark-line: #34423A;
+    --dark-text: #E8EFEA;
+    --dark-text-soft: #B4C0B9;
+}
+
+[data-theme="dark"] body {
+    background-color: var(--dark-page);
+    color: var(--dark-text);
+}
+
+/* Section backgrounds */
+[data-theme="dark"] :is(
+    [class~="bg-[#F5F3EE]"],
+    [class~="bg-[#FBF9F4]"],
+    [class~="bg-[#EEF2F5]"],
+    [class~="bg-[#EAE8E3]"],
+    [class~="bg-[#DDE2E4]"]
+) {
+    background-color: var(--dark-page);
+}
+
+/* White sections and cards */
+[data-theme="dark"] :is(
+    [class~="bg-white"],
+    [class~="bg-[#FFFFFF]"]
+) {
+    background-color: var(--dark-surface);
+}
+
+/* Grey boxes */
+[data-theme="dark"] :is(
+    [class~="bg-[#E9EFF0]"],
+    [class~="bg-[#E4EAE3]"],
+    [class~="bg-[#F0F0F0]"],
+    [class~="bg-gray-200"],
+    [class~="hover:bg-gray-50"]:hover,
+    [class~="hover:bg-gray-300"]:hover,
+    [class~="hover:bg-[#E0E0E0]"]:hover
+) {
+    background-color: var(--dark-raised);
+}
+
+/* Light green boxes behind icons, buttons and images */
+[data-theme="dark"] :is(
+    [class~="bg-[#E3EAE3]"],
+    [class~="bg-[#E3EAE5]"],
+    [class~="bg-[#EAF5EF]"],
+    [class~="bg-[#0B6C4B1A]"],
+    [class~="bg-[#06641A1A]"],
+    [class~="bg-[#0664110D]"],
+    [class~="bg-[#C2DAFF80]"]
+) {
+    background-color: var(--dark-chip);
+}
+
+/* Lines and borders */
+[data-theme="dark"] :is(
+    [class~="bg-[#E7E5E4]"],
+    [class~="bg-[#D6D3D1]"],
+    [class~="bg-[#BBE5C64D]"]
+) {
+    background-color: var(--dark-line);
+}
+
+[data-theme="dark"] :is(
+    [class~="border-gray-300"],
+    [class~="border-[#E7E8E9]"],
+    [class~="border-[#E4E2DD]"]
+) {
+    border-color: var(--dark-line);
+}
+
+/* Main text */
+[data-theme="dark"] :is(
+    [class~="text-[#333333]"],
+    [class~="text-[#1B1C19]"],
+    [class~="text-[#000000]"],
+    [class~="text-[#002F3C]"],
+    [class~="text-gray-800"]
+) {
+    color: var(--dark-text);
+}
+
+/* Softer text */
+[data-theme="dark"] :is(
+    [class~="text-[#525252]"],
+    [class~="text-[#666666]"],
+    [class~="text-[#5C403F]"],
+    [class~="text-[#78716C]"],
+    [class~="text-[#697077]"],
+    [class~="text-[#959595]"],
+    [class~="text-[#5B1B1B]"],
+    [class~="text-gray-500"],
+    [class~="text-gray-600"],
+    [class~="hover:text-[#78716C]"]:hover
+) {
+    color: var(--dark-text-soft);
+}
+
+/* Green text */
+[data-theme="dark"] :is(
+    [class~="text-[#009444]"],
+    [class~="text-[#0B6C4B]"]
+),
+[data-theme="dark"] [class~="marker:text-[#009444]"] *::marker {
+    color: var(--text-primary);
+}
+
+/* 404 page */
+[data-theme="dark"] [class~="from-blue-50"] {
+    background-image: none;
+}
+
+/* Icons. The #primary-icon filter is in component/theme/primaryIconFilter.jsx */
+.icon-primary,
+[data-theme="dark"] .icon-dark-primary {
+    filter: url(#primary-icon);
+}
+
+/* Bright photos that have text on top */
+[data-theme="dark"] .photo-dark-dim {
+    filter: brightness(0.28);
+}
+
+/* Partner logos are made for a white background */
+[data-theme="dark"] .logo-tile {
+    background-color: #fff;
+    border-radius: 0.5rem;
+}
+
+/* The switch shows the mode you will go to */
+.theme-sun,
+[data-theme="dark"] .theme-moon {
+    display: none;
+}
+
+[data-theme="dark"] .theme-sun {
+    display: block;
+}

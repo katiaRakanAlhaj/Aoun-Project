@@ -54,7 +54,7 @@ const ProductsGrid = ({ productsData }) => {
               </h1>
               <div className="mt-[1.3rem] flex gap-x-2">
                 <img
-                  className="w-[1rem] h-[1rem] mt-2 object-contain"
+                  className="icon-dark-primary w-[1rem] h-[1rem] mt-2 object-contain"
                   src={producIcon}
                   alt="icon"
                 />

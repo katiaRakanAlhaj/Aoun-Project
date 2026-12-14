@@ -18,7 +18,7 @@ const ForIndustrialCompanies = () => {
         </p>
         <button
           onClick={handleDownloadClick}
-          className="w-full h-[5rem] cursor-pointer shadow-lg mt-2 bg-white rounded-xl text-secondary font-bold text-xl"
+          className="w-full h-[5rem] cursor-pointer shadow-lg mt-2 bg-white rounded-xl text-primary font-bold text-xl"
         >
           {i18next.t("ForIndustrialCompanies.register_your_factory_now")}{" "}
         </button>

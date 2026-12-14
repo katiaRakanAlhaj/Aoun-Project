@@ -5,7 +5,7 @@ const BuildFuture = () => {
   return (
     <div className="w-full h-auto lg:py-[5rem] py-[3rem] bg-[#DDE2E4]">
       <div className="flex flex-col space-y-[2rem] items-center justify-center">
-        <img className="w-[2.5rem]" src={futureImage} />
+        <img className="icon-dark-primary w-[2.5rem]" src={futureImage} />
         <p className="md:text-[2.5rem] text-[1.7rem] font-bold text-[#333333]">
           {i18next.t("build_future.build_future")}{" "}
         </p>

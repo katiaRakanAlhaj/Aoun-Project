@@ -14,17 +14,21 @@ const Achievements = () => {
   return (
     <div className="w-full h-auto bg-[#EEF2F5]">
       <div className="container1 mx-auto py-[4rem]">
-        <h1 className="text-secondary text-center font-bold text-md">
+        <h1 className="text-primary text-center font-bold text-md">
           {i18next.t("achievements")}
         </h1>
         <div className="flex justify-center items-center">
           <SubTitle subTitle={i18next.t("home.number_speak")} />
         </div>
         <div className="grid lg:grid-cols-3 md:grid-cols-2 grid-cols-1 gap-x-[4rem] gap-y-[2rem] mt-[3rem]">
-          {achievementsData?.data?.achievements?.map((achievementsData) => (
-            <div className="w-full h-[22rem] p-[3rem] rounded-xl bg-white">
+          {achievementsData?.data?.achievements?.map((achievementsData, index) => (
+            <div key={index} className="w-full h-[22rem] p-[3rem] rounded-xl bg-white">
               <div className="w-[4rem] h-[4rem] rounded-xl bg-[#0664110D] flex justify-center items-center">
-                <img className="w-[2rem]" src={achievementsData?.icon} />
+                <img
+                  className="icon-primary w-[2rem]"
+                  src={achievementsData?.icon}
+                  alt=""
+                />
               </div>
               <h1 className="mt-[1.5rem] text-[2.5rem] font-bold text-dark">
                 {achievementsData?.number}

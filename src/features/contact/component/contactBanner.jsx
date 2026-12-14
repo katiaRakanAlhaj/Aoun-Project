@@ -5,7 +5,9 @@ import MainBanner from "../../../component/banner/mainBanner";
 const ContactBanner = () => {
   return (
     <div className="relative">
-      <MainBanner image={contactImage} height="lg:h-[19rem] h-[22rem]" />
+      <div className="photo-dark-dim">
+        <MainBanner image={contactImage} height="lg:h-[19rem] h-[22rem]" />
+      </div>
       <div className="absolute inset-0 flex flex-col items-center justify-center text-center">
         <h1 className="lg:text-[2.5rem] text-[2rem] font-bold text-primary">
           {i18next.t("contact_banner.contact_us")}{" "}

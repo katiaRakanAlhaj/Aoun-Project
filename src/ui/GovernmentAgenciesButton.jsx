@@ -2,7 +2,7 @@ const GovernmentAgenciesButton = ({ image, desc, onClick }) => {
   return (
     <div>
       <button
-        className="w-full flex justify-center items-center gap-x-4 h-[4rem] rounded-md bg-[#009444] text-white font-bold cursor-pointer hover:opacity-90 transition-opacity"
+        className="w-full flex justify-center items-center gap-x-4 h-[4rem] rounded-md bg-primary text-white font-bold cursor-pointer hover:opacity-90 transition-opacity"
         onClick={onClick}
         aria-label={`Download from ${desc}`}
       >

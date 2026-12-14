@@ -58,7 +58,7 @@ const TechnologySolutions = () => {
                 {item.name}
               </p>
               <img
-                className={`absolute ${i18next.language == "ar" ? "left-[1.5rem]" : "right-[1.5rem]"} top-[1.5rem] w-[2rem] h-[2rem] object-contain`}
+                className={`icon-dark-primary absolute ${i18next.language == "ar" ? "left-[1.5rem]" : "right-[1.5rem]"} top-[1.5rem] w-[2rem] h-[2rem] object-contain`}
                 src={item.icon}
                 alt={item.desc}
               />

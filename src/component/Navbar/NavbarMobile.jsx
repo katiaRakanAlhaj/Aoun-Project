@@ -4,6 +4,7 @@ import { useState, useEffect } from "react";
 import { FaBars, FaTimes } from "react-icons/fa";
 import logo from "../../assets/images/MARNAS LOGO.svg";
 import i18next from "i18next";
+import ThemeToggle from "../theme/themeToggle";
 
 const NavbarMobile = () => {
   const { t, i18n } = useTranslation();
@@ -112,16 +113,18 @@ const NavbarMobile = () => {
         }`}
       >
         <Link to={getLocalizedPath("")}>
-          <img className={`w-[20rem] ${i18next.language == "ar"?'mr-[-4rem]':'ml-[-4rem]'}`} src={logo} alt="logo" />
+          <img className={`icon-dark-primary w-[20rem] ${i18next.language == "ar"?'mr-[-4rem]':'ml-[-4rem]'}`} src={logo} alt="logo" />
         </Link>
 
         <div className="flex items-center gap-4">
+          <ThemeToggle className="w-[2.5rem] h-[2.5rem] text-[1.1rem]" />
+
           {/* Language Switcher */}
           <div
             onClick={changeLanguage}
             className="w-[4.5rem] flex rounded-sm justify-center items-center h-[2.5rem] text-primary font-bold cursor-pointer bg-[#E3EAE5] text-sm"
           >
-            {currentLang === "ar" ? "English" : "العربية"}
+            {currentLang === "ar" ? "English" : <span className="font-['Cairo']">العربية</span>}
           </div>
 
           {/* Menu Button */}

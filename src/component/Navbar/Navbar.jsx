@@ -2,6 +2,7 @@ import { Link, useNavigate, useLocation } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import logo from "../../assets/images/MARNAS LOGO.svg";
 import i18next from "i18next";
+import ThemeToggle from "../theme/themeToggle";
 
 const Navbar = () => {
   const { t, i18n } = useTranslation();
@@ -84,7 +85,7 @@ const Navbar = () => {
       className={`w-full bg-white h-[5rem] px-[5rem] flex items-center justify-between ${!isAboutPlatform ? "mt-[1.5rem]" : ""}`}
     >
       <Link to={getLocalizedPath("")}>
-        <img className={`w-[24rem] ${i18next.language == "ar"?'mr-[-4rem]':'ml-[-4rem]'}`} src={logo} alt="logo" />
+        <img className={`icon-dark-primary w-[24rem] ${i18next.language == "ar"?'mr-[-4rem]':'ml-[-4rem]'}`} src={logo} alt="logo" />
       </Link>
       <div className={`flex gap-x-[2.5rem] ${i18next.language == "ar"?'mr-[-6rem]':'ml-[-6rem]'}`}>
         {items.map((item, index) => (
@@ -101,11 +102,14 @@ const Navbar = () => {
           </Link>
         ))}
       </div>
-      <div
-        onClick={changeLanguage}
-        className="w-[5.5rem] flex rounded-sm justify-center items-center h-[3rem] text-primary font-bold cursor-pointer bg-[#E3EAE5]"
-      >
-        {currentLang === "ar" ? "English" : "العربية"}
+      <div className="flex items-center gap-x-[0.8rem]">
+        <ThemeToggle className="w-[3rem] h-[3rem] text-[1.2rem]" />
+        <div
+          onClick={changeLanguage}
+          className="w-[5.5rem] flex rounded-sm justify-center items-center h-[3rem] text-primary font-bold cursor-pointer bg-[#E3EAE5]"
+        >
+          {currentLang === "ar" ? "English" : <span className="font-['Cairo']">العربية</span>}
+        </div>
       </div>
     </div>
   );

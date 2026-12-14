@@ -35,7 +35,7 @@ const SocialIcons = ({contactData}) => {
             target="_blank"
             rel="noopener noreferrer"
             aria-label={social.label}
-            className="w-[3rem] h-[3rem] flex justify-center items-center bg-[#E4E7E5] rounded-xl cursor-pointer transition-all duration-300"
+            className="w-[2rem] h-[2rem] flex justify-center items-center text-primary cursor-pointer transition-opacity duration-300 hover:opacity-70"
           >
             <social.icon className="text-[1.5rem]" />
           </a>

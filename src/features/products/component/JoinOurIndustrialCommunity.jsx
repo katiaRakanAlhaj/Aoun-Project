@@ -7,7 +7,7 @@ const JoinOurIndustrialCommunity = ({ partnerData }) => {
     <div className="w-full h-auto bg-[#FFFFFF] lg:py-[5rem] py-[3rem]">
       <div className="flex justify-center flex-col items-center">
         <SecondTitleStyle title={i18next.t("Success_partners")} />
-        <div className="w-[6.5rem] h-[0.3rem] bg-secondary mt-[1rem] rounded-full"></div>
+        <div className="w-[6.5rem] h-[0.3rem] bg-primary mt-[1rem] rounded-full"></div>
       </div>
 
       <div className="mt-[4rem]">
@@ -15,7 +15,7 @@ const JoinOurIndustrialCommunity = ({ partnerData }) => {
           {partnerData?.data?.partners?.map((partnerData, sectionIndex) => (
             <div key={sectionIndex} className="mb-[5rem]">
               <div className="flex gap-x-4 items-center">
-                <p className="font-extrabold text-secondary text-xl">
+                <p className="font-extrabold text-primary text-xl">
                   {String(sectionIndex + 1).padStart(2, "0")}
                 </p>
                 <p className="text-[1.5rem] font-bold text-dark text-nowrap">
@@ -29,7 +29,7 @@ const JoinOurIndustrialCommunity = ({ partnerData }) => {
                   <div key={imageIndex} className="flex justify-center">
                     <img
                       src={image}
-                      className="w-[5rem] h-[5rem] object-cover"
+                      className="logo-tile w-[5rem] h-[5rem] object-cover"
                     />
                   </div>
                 ))}

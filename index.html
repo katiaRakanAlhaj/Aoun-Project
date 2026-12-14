@@ -29,6 +29,10 @@
             if (lang === "en") document.title = "Marnas Platform";
         })();
     </script>
+    <script>
+        // Apply the saved dark/light mode before the page shows (light is the default)
+        document.documentElement.dataset.theme = localStorage.getItem("theme") === "dark" ? "dark" : "light";
+    </script>
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
 </head>

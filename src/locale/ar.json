@@ -10,6 +10,7 @@
     "accept": "موافق",
     "reject": "رفض"
   },
+  "change_theme": "تغيير الوضع الليلي أو النهاري",
   "menu": {
     "home": "الرئيسية",
     "about_the_platform": "عن المنصة",
@@ -82,12 +83,12 @@
   "For_buyers_and_consumers": {
     "For_buyers_and_consumers": "للمشترين والمستهلكين",
     "support_company": "منتجات بلدك، بلمسة زر",
-    "discover_best_products": "اكتشف أفضل المنتجات العمانية التي تضاهي الجودة العالمية. منصتنا توفر لك تجربة تسوق حديثة، آمنة، وداعمة للمنتج المحلي الذي تفتخر به",
-    "Ease_of_discovery": "سهولة الاكتشاف",
-    "true_and_security": "ثقة وأمان",
-    "smart_search": "بحث ذكي حسب الفئات",
-    "secure_payment": "دفع آمن وضمان محلي",
-    "download_app": "حمل التطبيق"
+    "discover_best_products": "اكتشف منتجات المصانع والشركات المحلية في كل المحافظات، واطلبها من مكان واحد.",
+    "Ease_of_discovery": "سهولة التصفح",
+    "true_and_security": "دفع آمن",
+    "smart_search": "تصفّح حسب الأقسام",
+    "secure_payment": "ادفع إلكترونياً عبر بوابات معتمدة وموثوقة",
+    "download_app": "حمّل التطبيق"
   },
   "build_future": {
     "build_future": "لنكبر معاً",
@@ -159,7 +160,7 @@
     "email_title": "البريد الإلكتروني",
     "phone_title": "الهاتف",
     "main_headquarters": "المقر الرئيسي",
-    "address": "سلطنة عمان، مسقط، منطقة غلا الصناعية، الطابق الرابع"
+    "address": "سلطنة عُمان - محافظة ظفار - صلالة"
   },
   "blog": {
     "blog": "المدونة",

@@ -1,6 +1,6 @@
 import { useNavigate } from "react-router-dom";
-import thirdSectionImage from "../../../assets/images/01-مصنع (2).png";
-import menImage from "../../../assets/images/03-من-المصنع-إلى-البيت.png";
+import thirdSectionImage from "../../../assets/images/01-مصنع.webp";
+import menImage from "../../../assets/images/03-من-المصنع-إلى-البيت.webp";
 import rocket from "../../../assets/images/rocket.svg";
 import trueImage from "../../../assets/images/true.svg";
 import i18next from "i18next";
@@ -44,7 +44,7 @@ const PlatformCompanies = () => {
             </div>
             {/* second column inside first main column */}
             <div className="flex flex-col space-y-[1.5rem] mt-[4rem]">
-              <div className="w-full h-[8.5rem] bg-[#009444] rounded-lg p-[1.5rem]">
+              <div className="w-full h-[8.5rem] bg-primary rounded-lg p-[1.5rem]">
                 <img src={rocket} className="w-[2rem]" />
                 <p className="text-white font-bold text-lg mt-3">
                   {i18next.t("for_company.professional_marketing")}
@@ -75,7 +75,7 @@ const PlatformCompanies = () => {
             <div className="flex flex-col space-y-[1.5rem] mt-[2rem]">
               {companyOffers?.map((companyOffers, index) => (
                 <div key={index} className="flex gap-x-2 items-center">
-                  <img className="w-[1.5rem]" src={trueImage} />
+                  <img className="icon-dark-primary w-[1.5rem]" src={trueImage} />
                   <p className="text-dark text-lg">
                     {companyOffers?.desc}
                   </p>
@@ -84,7 +84,7 @@ const PlatformCompanies = () => {
             </div>
             <button 
               onClick={handleRegisterClick}
-              className="h-[4rem] w-[15rem] bg-[#009444] mt-[2.5rem] rounded-md font-bold text-white text-lg cursor-pointer"
+              className="h-[4rem] w-[15rem] bg-primary mt-[2.5rem] rounded-md font-bold text-white text-lg cursor-pointer"
             >
               {i18next.t("for_company.register_company")}
             </button>

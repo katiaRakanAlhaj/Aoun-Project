@@ -3,10 +3,12 @@ import Navbar from "./Navbar/Navbar";
 import NavbarMobile from "./Navbar/NavbarMobile";
 import Footer from "./footer/footer";
 import CookieBanner from "./cookies/cookieBanner";
+import PrimaryIconFilter from "./theme/primaryIconFilter";
 
 function Wrapper() {
   return (
     <div className="size-full relative">
+      <PrimaryIconFilter />
       {/* <ScrollToTop /> */}
        <div className="hidden lg:flex">
         <Navbar />

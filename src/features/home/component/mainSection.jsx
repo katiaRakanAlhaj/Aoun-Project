@@ -1,6 +1,6 @@
 import i18next from "i18next";
 import { useNavigate, useLocation } from "react-router-dom";
-import mainImage from "../../../assets/images/01-مصنع.png";
+import mainImage from "../../../assets/images/01-مصنع.webp";
 import settings from "../../../assets/images/settings.svg";
 const MainSection = ({homePageData}) => {
     const googlePlayLink = homePageData?.data?.google_play_link || "#";
@@ -81,7 +81,7 @@ const MainSection = ({homePageData}) => {
             </button>
             <button 
               // onClick={handleDiscoverProducts}
-              className="w-full sm:w-[14rem] h-[3.5rem] md:h-[4rem] cursor-pointer bg-[#DDE0E4] shadow-lg text-[1rem] md:text-[1.2rem] font-bold rounded-md text-dark hover:bg-[#ccd0d4] transition-colors"
+              className="w-full sm:w-[14rem] h-[3.5rem] md:h-[4rem] cursor-pointer bg-primary shadow-lg text-[1rem] md:text-[1.2rem] font-bold rounded-md text-white hover:bg-[#ccd0d4] transition-colors"
             >
               {i18next.t("home.discover_products")}
             </button>
@@ -108,7 +108,7 @@ const MainSection = ({homePageData}) => {
                   <img
                     src={settings}
                     alt="Settings"
-                    className="w-5 md:w-auto"
+                    className="icon-dark-primary w-5 md:w-auto"
                   />
                 </div>
                 <p className="font-bold text-sm md:text-md text-dark">

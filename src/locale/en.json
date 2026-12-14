@@ -10,6 +10,7 @@
     "accept": "Accept",
     "reject": "Reject"
   },
+  "change_theme": "Switch dark or light mode",
   "menu": {
     "home": "Home",
     "about_the_platform": "About the Platform",
@@ -35,7 +36,7 @@
     "browse_products": "Browse products",
     "about_us": "About Us",
     "Awn_app": "The marnas application",
-    "number_speak": "Numbers speak",
+    "number_speak": "Numbers that speak",
     "download_app": "Download the app",
     "oman_vission": "From the factory to your home",
     "support_product": "Local factory products,",
@@ -77,17 +78,17 @@
     "Smart inventory management tools": "A direct path from factory to consumer",
     "Sales performance and growth reports": "Easy to join, and the Marnas team helps you get started",
     "professional_marketing": "Get your brand in front of new customers",
-    "Increase in digital reach": "Increase in digital reach",
+    "Increase in digital reach": "local factory and company products",
     "register_company": "Register your company now"
   },
   "For_buyers_and_consumers": {
     "For_buyers_and_consumers": "For buyers and consumers",
     "support_company": "Local products, one tap away",
-    "discover_best_products": "Discover the best Omani products that match global quality. Our platform offers you a modern, secure shopping experience that supports local products you can be proud of.",
-    "Ease_of_discovery": "Ease of discovery",
-    "true_and_security": "Trust and security",
-    "smart_search": "Smart search by categories",
-    "secure_payment": "Secure payment and local warranty",
+    "discover_best_products": "Discover products from local factories and companies in every governorate, and order them from one place.",
+    "Ease_of_discovery": "Easy browsing",
+    "true_and_security": "Secure payment",
+    "smart_search": "Browse by category",
+    "secure_payment": "Pay online through approved, trusted gateways",
     "download_app": "Download the app"
   },
   "build_future": {
@@ -160,7 +161,7 @@
     "email_title": "Email",
     "phone_title": "Phone",
     "main_headquarters": "Main headquarters",
-    "address": "Sultanate of Oman, Muscat, Ghala Industrial Area, Fourth Floor"
+    "address": "Sultanate of Oman - Dhofar Governorate - Salalah"
   },
   "blog": {
     "blog": "blog",

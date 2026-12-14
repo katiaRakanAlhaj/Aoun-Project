@@ -13,7 +13,7 @@ const Statistics = () => {
         <div className="grid lg:grid-cols-3 md:grid-cols-2 grid-cols-1 gap-y-[2rem] justify-between">
           {achievementsData?.data?.achievements?.map((achievementsData) => (
             <div className="flex flex-col items-center">
-              <h1 className="text-6xl text-secondary font-extrabold opacity-100">
+              <h1 className="text-6xl text-primary font-extrabold opacity-100">
                 {achievementsData?.number}
               </h1>
               <p className="text-md text-[#333333] mt-[1rem]">

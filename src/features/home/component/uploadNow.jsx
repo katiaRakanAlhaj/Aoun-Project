@@ -1,4 +1,4 @@
-import uploadApp from "../../../assets/images/uploadApp (2).png";
+import uploadApp from "../../../assets/images/02-منتجات-محلية (1).webp";
 import mobile from "../../../assets/images/mobile.svg";
 import googlePlay from "../../../assets/images/google_play.svg";
 import i18next from "i18next";

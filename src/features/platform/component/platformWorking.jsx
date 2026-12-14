@@ -59,7 +59,7 @@ const PlatformWorking = () => {
                 <div className="w-[4rem] h-[4rem] flex justify-center items-center bg-[#E3EAE3] rounded-md">
                   <img
                     src={step?.image}
-                    className="w-[2rem]"
+                    className="icon-dark-primary w-[2rem]"
                     alt={step?.title}
                   />
                 </div>

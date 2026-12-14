@@ -3,7 +3,7 @@ import explore from "../../../assets/images/explore.svg";
 import secure from "../../../assets/images/secure.svg";
 import { DownloadAppSectionButton } from "../../../ui/DownloadAppSectionButton";
 import MainSection from "../../home/component/mainSection";
-import supplierImage from "../../../assets/images/02-منتجات-محلية (2).png";
+import supplierImage from "../../../assets/images/02-منتجات-محلية (1).webp";
 import upload from "../../../assets/images/upload.svg";
 import i18next from "i18next";
 import { useNavigate } from "react-router-dom";
@@ -57,7 +57,7 @@ const DownloadAppSection = () => {
                 </div>
                 <button
                   onClick={handleDownloadClick}
-                  className="w-full h-[4rem] rounded-md gap-x-4 bg-[#009444] mt-[3rem] cursor-pointer flex justify-center items-center"
+                  className="w-full h-[4rem] rounded-md gap-x-4 bg-primary mt-[3rem] cursor-pointer flex justify-center items-center"
                 >
                   <img src={upload} className="w-[1.2rem]" />
                   <p className="font-bold text-white text-lg">

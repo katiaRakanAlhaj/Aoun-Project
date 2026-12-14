@@ -31,7 +31,7 @@ const JourneyOfSuccess = () => {
         <SecondTitleStyle
           title={i18next.t("journey_of_success.journey_of_success")}
         />
-        <div className="w-[5.5rem] h-[0.3rem] bg-secondary mt-[1rem] rounded-full"></div>
+        <div className="w-[5.5rem] h-[0.3rem] bg-primary mt-[1rem] rounded-full"></div>
       </div>
 
       <div className="container4 mx-auto mt-[2rem] md:mt-[3rem] px-4 md:px-0">

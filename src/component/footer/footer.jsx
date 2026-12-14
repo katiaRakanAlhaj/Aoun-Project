@@ -88,7 +88,7 @@ const Footer = () => {
           >
             <Link to={getLocalizedPath("")}>
               <img
-                className={`w-[20rem] ${i18next.language == "ar" ? 'md:mr-[-6.2rem]' : 'md:ml-[-6.2rem]'} cursor-pointer mt-[-10rem]`}
+                className={`icon-dark-primary w-[20rem] ${i18next.language == "ar" ? 'md:mr-[-6.2rem]' : 'md:ml-[-6.2rem]'} cursor-pointer mt-[-10rem]`}
                 src={logo}
                 alt="logo"
               />
