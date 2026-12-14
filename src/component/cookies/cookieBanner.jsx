@@ -26,13 +26,14 @@ const CookieBanner = () => {
     <div
       role="region"
       aria-label={t("cookies.message")}
-      className="fixed bottom-0 inset-x-0 z-40 bg-white border-t-2 border-[#009444] shadow-[0_-4px_24px_rgba(0,0,0,0.12)]"
+      className="sticky bottom-0 z-40 bg-white border-t-2 border-[#009444] shadow-[0_-4px_24px_rgba(0,0,0,0.12)]"
     >
       <div className="container1 mx-auto px-4 md:px-0 py-[1.2rem] flex flex-col md:flex-row items-center justify-between gap-4">
         <p className="text-[#525252] text-center md:text-start">
           {t("cookies.message")}{" "}
           <Link
             to={`/${i18n.language}/Privacy`}
+            target="_blank"
             className="text-[#009444] font-bold underline"
           >
             {t("footer.privacy_policy")}

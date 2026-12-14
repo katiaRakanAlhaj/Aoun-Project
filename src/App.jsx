@@ -20,6 +20,10 @@ import Products from "./pages/products";
 import Blog from "./pages/blog";
 import SingleBlog from "./pages/singleBlog";
 import Contact from "./pages/contact";
+import PrivacyPolicyPage from "./component/privacyPolicy/components/PrivacyPolicyPage";
+import CondationsPage from "./component/Condations/component/CondationsPage";
+import ReturnsPage from "./component/Returns/component/ReturnsPage";
+import DeliveryPolicyPage from "./component/DeliveryPolicy/component/DeliveryPolicyPage";
 
 // 🟨 React Query setup
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
@@ -95,6 +99,10 @@ function App() {
           <Route path="Blog" element={<Blog />} />
           <Route path="blog/:id" element={<SingleBlog />} />
           <Route path="Contact" element={<Contact />} />
+          <Route path="Privacy" element={<PrivacyPolicyPage />} />
+          <Route path="Terms" element={<CondationsPage />} />
+          <Route path="Returns" element={<ReturnsPage />} />
+          <Route path="Shipping" element={<DeliveryPolicyPage />} />
 
           {/* Add 404 route - this will catch all unmatched routes */}
           <Route path="*" element={<NotFound />} />

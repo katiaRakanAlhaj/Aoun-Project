@@ -1,6 +1,10 @@
 {
   "site_title": "Marnas Platform",
   "site_description": "Marnas is a smart digital platform that connects local factories and companies directly with consumers.",
+  "privacy_unavailable": "The privacy policy can't be loaded right now. Please try again later.",
+  "terms_unavailable": "The terms and conditions are not available in English yet.",
+  "returns_unavailable": "The return and refund policy is not available right now.",
+  "delivery_unavailable": "The delivery policy is not available right now.",
   "cookies": {
     "message": "This website uses cookies to ensure you get the best experience.",
     "accept": "Accept",

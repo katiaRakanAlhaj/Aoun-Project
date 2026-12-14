@@ -69,10 +69,10 @@ const Footer = () => {
 
   // New Legal Links Array
   const legalLinks = [
-    { desc: t("footer.terms_and_conditions"), path: "Terms" },
-    { desc: t("footer.privacy_policy"), path: "Privacy" },
-    { desc: t("footer.return_refund_policy"), path: "Returns" },
-    { desc: t("footer.shipping_policy"), path: "Shipping" },
+    { desc: t("footer.terms_and_conditions"), path: "Terms", newWindow: true },
+    { desc: t("footer.privacy_policy"), path: "Privacy", newWindow: true },
+    { desc: t("footer.return_refund_policy"), path: "Returns", newWindow: true },
+    { desc: t("footer.shipping_policy"), path: "Shipping", newWindow: true },
   ];
 
   return (
@@ -158,7 +158,10 @@ const Footer = () => {
           <div className="flex flex-wrap justify-center items-center gap-x-4 gap-y-2 md:gap-x-6">
             {legalLinks.map((link, index) => (
               <div key={index} className="flex items-center gap-x-4 md:gap-x-6">
-                <Link to={getLocalizedPath(link.path)}>
+                <Link
+                  to={getLocalizedPath(link.path)}
+                  target={link.newWindow ? "_blank" : undefined}
+                >
                   <p className="text-[#009444] text-sm md:text-[1.1rem] font-medium hover:text-primary/80 transition-colors cursor-pointer">
                     {link.desc}
                   </p>
